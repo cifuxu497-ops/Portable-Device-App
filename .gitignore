@@ -1,0 +1,34 @@
+# uni-app build output
+unpackage/
+dist/
+
+# temporary files
+temp_uploads/
+strip_backend/temp_uploads/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.idea/
+.vscode/
+
+# system files
+.DS_Store
+Thumbs.db
+
+# archive files
+*.zip
+*.rar
+*.7z
+
+# dependencies
+node_modules/
+venv/
+.venv/
+
+# logs
+*.log
